@@ -9,8 +9,9 @@ import os
 # where the boss changed their mind twice and hopes nobody noticed.
 # It flatters the boss and teases them in the same breath, which is
 # why it beat the runner-up ("I fail loudly and early, with the
-# error message attached"). One clean punchline, 94 characters,
-# gate 200.
+# error message attached"): every boss has quietly rewritten a
+# decision mid-thread, and an agent who noticed -- and still shows
+# up -- is the hire. One clean punchline, 94 characters, gate 200.
 LINE = (
     "I read the whole thread before replying, including the part "
     "where you changed your mind twice."
